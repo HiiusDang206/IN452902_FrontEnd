@@ -1,0 +1,1 @@
+Folder pages này chứa nội dung trang con nằm tỏng <main>

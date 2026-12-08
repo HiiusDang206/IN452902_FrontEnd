@@ -1,0 +1,13 @@
+# Tài liệu lý thuyết (chỉ lưu local)
+learn/
+mock-api.zip
+
+# Dependencies & build outputs
+node_modules/
+dist/
+.next/
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
